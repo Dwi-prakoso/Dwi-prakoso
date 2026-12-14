@@ -5,7 +5,7 @@
 <br />
 
 <div align="center">
-  <h3>Hi, I'm Firman 👋</h3>
+  <h3>Hi, I'm Dwi 👋</h3>
   <p>Information Systems Student · Web & Software Development</p>
 </div>
 
